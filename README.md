@@ -18,7 +18,7 @@ All personal information is fictitious.
 
 **Links:**
 - [Project instructions](https://roadmap.sh/projects/single-page-cv)
-- [Live webpage](https://nthminx.github.io/roadmap-projects/single-page-cv/cv.html)
+- [Live webpage](https://nthminx.github.io/roadmap-projects/single-page-cv/index.html)
 - [Source code](./single-page-cv/)
 
 ---
