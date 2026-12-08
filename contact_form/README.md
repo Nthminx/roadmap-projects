@@ -9,7 +9,8 @@ The purpose of this project is to develop practical knowledge of HTML forms, sem
 ## Project Brief
 
 [Roadmap.sh — Contact Form](https://roadmap.sh/projects/contact-form)
-[Completed form](https://roadmap.sh/projects/contact-form)
+
+[Completed form](https://github.com/Nthminx/roadmap-projects/blob/main/contact_form/index.html))
 
 ## Features
 
