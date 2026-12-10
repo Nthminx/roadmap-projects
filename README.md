@@ -65,3 +65,24 @@ This repository contains projects completed as part of my self-taught web develo
 - [Source code](./pricing_comparison_table/)
 
 ---
+
+## Project 4 — Blog Post Page
+
+**Description:** An HTML-only educational blog called The Wildlife Journal, exploring the importance of insects, pollination and insect-friendly gardening. The project focuses on semantic article structure, accessibility and presenting a variety of content using appropriate HTML elements. The blog and its contributors are fictional.
+
+**Technologies:** HTML5
+
+**Skills Practised:**
+- Semantic HTML and article structure
+- Semantic text elements
+- Quotations and citations
+- Accessible images and captions
+- Publication dates
+- Code blocks and HTML character references
+- Metadata and favicons
+- Navigation and relative file paths
+
+**Project Links:**
+- [Live Demo](https://nthminx.github.io/roadmap-projects/blog_post_page/)
+- [Source Code](./blog_post_page/)
+- [Project README](./blog_post_page/README.md)
