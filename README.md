@@ -83,6 +83,7 @@ This repository contains projects completed as part of my self-taught web develo
 - Navigation and relative file paths
 
 **Project Links:**
+- [Project instructions](https://roadmap.sh/projects/blog-post-page)
 - [Live Demo](https://nthminx.github.io/roadmap-projects/blog_post_page/)
 - [Source Code](./blog_post_page/)
 - [Project README](./blog_post_page/README.md)
