@@ -28,7 +28,7 @@ The purpose of this project is to develop skills in semantic HTML, accessible ta
 - Organising structured data
 
 ## Technologies Used
-
+git push
 - HTML5
 
 No CSS or JavaScript has been used, in accordance with the project requirements.

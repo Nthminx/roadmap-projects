@@ -1,3 +1,4 @@
+
 # Roadmap.sh Projects
 
 This repository contains projects completed as part of my self-taught web development journey using Roadmap.sh.
@@ -41,5 +42,26 @@ This repository contains projects completed as part of my self-taught web develo
 - [Project instructions](https://roadmap.sh/projects/contact-form)
 - [Live webpage](https://nthminx.github.io/roadmap-projects/contact_form/index.html)
 - [Source code](./contact_form/)
+
+---
+
+## Project 03 - Pricing Comparison Table
+
+**Description:** An HTML-only comparison table for a fictional company, Acme, comparing the Free, Pro and Business subscription plans by storage allowance, number of projects and customer support.
+
+**Skills practised:**
+- Semantic HTML
+- HTML table structure and nesting
+- Table captions, headers, bodies and footers
+- Accessible row and column headers
+- Header scope attributes
+- Merging table cells using colspan
+- Organising structured data
+- HTML debugging
+
+**Links:**
+- [Project instructions](https://roadmap.sh/projects/pricing-comparison-table)
+- [Live webpage](https://nthminx.github.io/roadmap-projects/pricing_comparison_table/index.html)
+- [Source code](./pricing_comparison_table/)
 
 ---
