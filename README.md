@@ -87,3 +87,32 @@ This repository contains projects completed as part of my self-taught web develo
 - [Live Demo](https://nthminx.github.io/roadmap-projects/blog_post_page/)
 - [Source Code](./blog_post_page/)
 - [Project README](./blog_post_page/README.md)
+
+---
+
+## Project 05 — Photo Showcase
+
+**Description:** An HTML-only woodland animal photography gallery featuring photographs of foxes, squirrels and raccoons, alongside embedded video content. The project focuses on semantic multimedia elements, accessibility and image optimisation.
+
+**Technologies:** HTML5
+
+**Skills Practised:**
+
+- Semantic HTML
+- Image elements and alternative text
+- Figure and figcaption elements
+- Decorative and informative images
+- Image dimensions and aspect ratios
+- Image optimisation using ImageMagick
+- WebP format conversion
+- Embedded video and playback controls
+- Video poster images and alternative sources
+- Relative file paths and asset organisation
+- Multimedia accessibility
+
+**Project Links:**
+
+- [Project Instructions](https://roadmap.sh/projects/photo-showcase)
+- [Live Demo](https://nthminx.github.io/roadmap-projects/photo_showcase/)
+- [Source Code](./photo_showcase/)
+- [Project README](./photo_showcase/README.md)
